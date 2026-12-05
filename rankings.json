@@ -1,10 +1,10 @@
 {
   "gainers": [
     {
-      "avg_volume": 5539839,
+      "avg_volume": 5554080,
       "currency": "USD",
       "day_pct": 8.31,
-      "dollar_volume": 763351934,
+      "dollar_volume": 765890357,
       "month_base": 144.42,
       "month_pct": 23.42,
       "name": "Fortinet, Inc.",
@@ -13,10 +13,10 @@
       "week_pct": 27.8
     },
     {
-      "avg_volume": 948922,
+      "avg_volume": 948970,
       "currency": "USD",
       "day_pct": 1.02,
-      "dollar_volume": 320728803,
+      "dollar_volume": 320747786,
       "month_base": 328.64,
       "month_pct": 20.47,
       "name": "F5, Inc.",
@@ -25,10 +25,10 @@
       "week_pct": 22.62
     },
     {
-      "avg_volume": 29553022,
+      "avg_volume": 29629225,
       "currency": "USD",
       "day_pct": -10.54,
-      "dollar_volume": 853372840,
+      "dollar_volume": 855734371,
       "month_base": 26.26,
       "month_pct": 18.01,
       "name": "IonQ, Inc.",
@@ -37,10 +37,10 @@
       "week_pct": 24.11
     },
     {
-      "avg_volume": 4546636,
+      "avg_volume": 4548190,
       "currency": "USD",
       "day_pct": 2.77,
-      "dollar_volume": 1426199729,
+      "dollar_volume": 1426796672,
       "month_base": 331.75,
       "month_pct": 15.75,
       "name": "Cloudflare, Inc.",
@@ -49,10 +49,10 @@
       "week_pct": 29.39
     },
     {
-      "avg_volume": 7630208,
+      "avg_volume": 7631360,
       "currency": "USD",
       "day_pct": 7.28,
-      "dollar_volume": 678146932,
+      "dollar_volume": 678272287,
       "month_base": 94.1,
       "month_pct": 15.64,
       "name": "Akamai Technologies, Inc.",
@@ -61,10 +61,10 @@
       "week_pct": 20.08
     },
     {
-      "avg_volume": 1365417,
+      "avg_volume": 1365485,
       "currency": "USD",
       "day_pct": -2.18,
-      "dollar_volume": 368730302,
+      "dollar_volume": 368750686,
       "month_base": 260.89,
       "month_pct": 15.58,
       "name": "Biogen Inc.",
@@ -73,10 +73,10 @@
       "week_pct": 14.13
     },
     {
-      "avg_volume": 8905536,
+      "avg_volume": 8907440,
       "currency": "USD",
       "day_pct": 1.02,
-      "dollar_volume": 3292431888,
+      "dollar_volume": 3293320104,
       "month_base": 403.96,
       "month_pct": 15.51,
       "name": "Palo Alto Networks, Inc.",
@@ -85,10 +85,10 @@
       "week_pct": 27.22
     },
     {
-      "avg_volume": 121024703,
+      "avg_volume": 121119490,
       "currency": "USD",
       "day_pct": 1.33,
-      "dollar_volume": 11784344626,
+      "dollar_volume": 11794056482,
       "month_base": 89.83,
       "month_pct": 14.06,
       "name": "Sandisk Corporation",
@@ -97,10 +97,10 @@
       "week_pct": 20.03
     },
     {
-      "avg_volume": 12694943,
+      "avg_volume": 12708155,
       "currency": "USD",
       "day_pct": -1.59,
-      "dollar_volume": 2912914973,
+      "dollar_volume": 2916446793,
       "month_base": 235.24,
       "month_pct": 13.63,
       "name": "CrowdStrike Holdings, Inc.",
@@ -109,10 +109,10 @@
       "week_pct": 23.07
     },
     {
-      "avg_volume": 12421599,
+      "avg_volume": 12439825,
       "currency": "USD",
       "day_pct": -1.02,
-      "dollar_volume": 114937280,
+      "dollar_volume": 115132659,
       "month_base": 9.55,
       "month_pct": 12.25,
       "name": "BlackBerry Limited",
@@ -121,10 +121,10 @@
       "week_pct": 18.45
     },
     {
-      "avg_volume": 18292182,
+      "avg_volume": 18299260,
       "currency": "USD",
       "day_pct": -5.14,
-      "dollar_volume": 3424745986,
+      "dollar_volume": 3426271473,
       "month_base": 192.42,
       "month_pct": 12.0,
       "name": "Bloom Energy Corporation",
@@ -133,10 +133,10 @@
       "week_pct": 32.2
     },
     {
-      "avg_volume": 23107987,
+      "avg_volume": 23201465,
       "currency": "USD",
       "day_pct": 0.37,
-      "dollar_volume": 2272040483,
+      "dollar_volume": 2282272607,
       "month_base": 98.13,
       "month_pct": 11.55,
       "name": "Cisco Systems, Inc.",
@@ -145,10 +145,10 @@
       "week_pct": 12.8
     },
     {
-      "avg_volume": 5016877,
+      "avg_volume": 5018155,
       "currency": "USD",
       "day_pct": -1.48,
-      "dollar_volume": 1238575911,
+      "dollar_volume": 1238921696,
       "month_base": 245.24,
       "month_pct": 10.34,
       "name": "International Business Machines",
@@ -157,10 +157,10 @@
       "week_pct": 9.08
     },
     {
-      "avg_volume": 1530315,
+      "avg_volume": 1530585,
       "currency": "USD",
       "day_pct": -3.74,
-      "dollar_volume": 919864675,
+      "dollar_volume": 920041386,
       "month_base": 596.25,
       "month_pct": 9.83,
       "name": "Quanta Services, Inc.",
@@ -169,10 +169,10 @@
       "week_pct": 12.79
     },
     {
-      "avg_volume": 4799353,
+      "avg_volume": 4806670,
       "currency": "USD",
       "day_pct": -2.09,
-      "dollar_volume": 843552942,
+      "dollar_volume": 844917902,
       "month_base": 170.86,
       "month_pct": 9.18,
       "name": "Datadog, Inc.",
@@ -181,10 +181,10 @@
       "week_pct": 12.54
     },
     {
-      "avg_volume": 7636885,
+      "avg_volume": 7645215,
       "currency": "USD",
       "day_pct": 3.24,
-      "dollar_volume": 825695438,
+      "dollar_volume": 826648588,
       "month_base": 105.56,
       "month_pct": 8.4,
       "name": "Newmont Corporation",
@@ -193,10 +193,10 @@
       "week_pct": 7.07
     },
     {
-      "avg_volume": 1334362,
+      "avg_volume": 1334515,
       "currency": "USD",
       "day_pct": 1.53,
-      "dollar_volume": 226736019,
+      "dollar_volume": 226764179,
       "month_base": 170.07,
       "month_pct": 8.18,
       "name": "CDW Corporation",
@@ -205,10 +205,10 @@
       "week_pct": 2.73
     },
     {
-      "avg_volume": 10403731,
+      "avg_volume": 10407415,
       "currency": "USD",
       "day_pct": -5.59,
-      "dollar_volume": 3396720296,
+      "dollar_volume": 3398028831,
       "month_base": 328.4,
       "month_pct": 8.15,
       "name": "Dell Technologies Inc.",
@@ -217,10 +217,10 @@
       "week_pct": 12.06
     },
     {
-      "avg_volume": 7541100,
+      "avg_volume": 7590025,
       "currency": "USD",
       "day_pct": -0.99,
-      "dollar_volume": 513838648,
+      "dollar_volume": 517415102,
       "month_base": 67.66,
       "month_pct": 8.04,
       "name": "Williams Companies, Inc. (The)",
@@ -229,10 +229,10 @@
       "week_pct": 8.89
     },
     {
-      "avg_volume": 1455834,
+      "avg_volume": 1456305,
       "currency": "USD",
       "day_pct": 2.97,
-      "dollar_volume": 419623139,
+      "dollar_volume": 419770273,
       "month_base": 289.83,
       "month_pct": 7.68,
       "name": "Targa Resources, Inc.",
@@ -243,10 +243,10 @@
   ],
   "losers": [
     {
-      "avg_volume": 28681965,
+      "avg_volume": 28772605,
       "currency": "USD",
       "day_pct": -9.24,
-      "dollar_volume": 2469471760,
+      "dollar_volume": 2475308998,
       "month_base": 79.55,
       "month_pct": -19.04,
       "name": "Strategy Inc",
@@ -255,10 +255,10 @@
       "week_pct": -21.1
     },
     {
-      "avg_volume": 55365131,
+      "avg_volume": 55381530,
       "currency": "USD",
       "day_pct": -4.0,
-      "dollar_volume": 153415333,
+      "dollar_volume": 153454692,
       "month_base": 2.89,
       "month_pct": -16.96,
       "name": "NIO Inc.",
@@ -267,10 +267,10 @@
       "week_pct": -15.79
     },
     {
-      "avg_volume": 9655906,
+      "avg_volume": 9676690,
       "currency": "USD",
       "day_pct": -6.22,
-      "dollar_volume": 1069932308,
+      "dollar_volume": 1071830334,
       "month_base": 103.91,
       "month_pct": -12.12,
       "name": "Coinbase Global, Inc.",
@@ -279,10 +279,10 @@
       "week_pct": -14.69
     },
     {
-      "avg_volume": 4545904,
+      "avg_volume": 4546940,
       "currency": "USD",
       "day_pct": 1.37,
-      "dollar_volume": 360593865,
+      "dollar_volume": 360668989,
       "month_base": 82.51,
       "month_pct": -12.11,
       "name": "DexCom, Inc.",
@@ -291,10 +291,10 @@
       "week_pct": -14.83
     },
     {
-      "avg_volume": 40319484,
+      "avg_volume": 40345285,
       "currency": "USD",
       "day_pct": -12.8,
-      "dollar_volume": 253183146,
+      "dollar_volume": 253322320,
       "month_base": 5.77,
       "month_pct": -12.05,
       "name": "MARA Holdings, Inc.",
@@ -303,10 +303,10 @@
       "week_pct": -9.21
     },
     {
-      "avg_volume": 30243166,
+      "avg_volume": 30278955,
       "currency": "USD",
       "day_pct": -9.44,
-      "dollar_volume": 3386195643,
+      "dollar_volume": 3389685796,
       "month_base": 110.44,
       "month_pct": -11.7,
       "name": "Oracle Corporation",
@@ -315,10 +315,10 @@
       "week_pct": -8.97
     },
     {
-      "avg_volume": 11213474,
+      "avg_volume": 11216030,
       "currency": "USD",
       "day_pct": 2.2,
-      "dollar_volume": 349104497,
+      "dollar_volume": 349177041,
       "month_base": 31.95,
       "month_pct": -11.17,
       "name": "Copart, Inc.",
@@ -327,10 +327,10 @@
       "week_pct": -14.52
     },
     {
-      "avg_volume": 380487603,
+      "avg_volume": 381135885,
       "currency": "USD",
       "day_pct": -7.81,
-      "dollar_volume": 59744891759,
+      "dollar_volume": 59834879824,
       "month_base": 152.55,
       "month_pct": -9.01,
       "name": "NVIDIA Corporation",
@@ -339,10 +339,10 @@
       "week_pct": -7.76
     },
     {
-      "avg_volume": 6392268,
+      "avg_volume": 6411215,
       "currency": "USD",
       "day_pct": 4.05,
-      "dollar_volume": 139754707,
+      "dollar_volume": 140139327,
       "month_base": 22.27,
       "month_pct": -8.85,
       "name": "Hormel Foods Corporation",
@@ -351,10 +351,10 @@
       "week_pct": -10.65
     },
     {
-      "avg_volume": 9694560,
+      "avg_volume": 9700000,
       "currency": "USD",
       "day_pct": -13.03,
-      "dollar_volume": 220021899,
+      "dollar_volume": 220129390,
       "month_base": 21.64,
       "month_pct": -8.69,
       "name": "Oklo Inc.",
@@ -363,10 +363,10 @@
       "week_pct": -5.23
     },
     {
-      "avg_volume": 2139843,
+      "avg_volume": 2139885,
       "currency": "USD",
       "day_pct": 0.64,
-      "dollar_volume": 90200175,
+      "dollar_volume": 90201833,
       "month_base": 43.08,
       "month_pct": -8.03,
       "name": "Alexandria Real Estate Equities",
@@ -375,10 +375,10 @@
       "week_pct": -8.65
     },
     {
-      "avg_volume": 7168684,
+      "avg_volume": 7168805,
       "currency": "USD",
       "day_pct": -2.05,
-      "dollar_volume": 429443086,
+      "dollar_volume": 429449646,
       "month_base": 58.59,
       "month_pct": -7.82,
       "name": "Fiserv, Inc.",
@@ -387,10 +387,10 @@
       "week_pct": -12.16
     },
     {
-      "avg_volume": 27422579,
+      "avg_volume": 27438715,
       "currency": "USD",
       "day_pct": -3.66,
-      "dollar_volume": 13712209271,
+      "dollar_volume": 13719470493,
       "month_base": 487.2,
       "month_pct": -7.64,
       "name": "Microsoft Corporation",
@@ -399,10 +399,10 @@
       "week_pct": -8.69
     },
     {
-      "avg_volume": 554195,
+      "avg_volume": 554220,
       "currency": "USD",
       "day_pct": -1.47,
-      "dollar_volume": 387814448,
+      "dollar_volume": 387830948,
       "month_base": 707.19,
       "month_pct": -7.6,
       "name": "Fair Isaac Corporation",
@@ -411,10 +411,10 @@
       "week_pct": -7.78
     },
     {
-      "avg_volume": 62840478,
+      "avg_volume": 62842140,
       "currency": "USD",
       "day_pct": -1.4,
-      "dollar_volume": 776666598,
+      "dollar_volume": 776686529,
       "month_base": 12.97,
       "month_pct": -7.56,
       "name": "Nu Holdings Ltd.",
@@ -423,10 +423,10 @@
       "week_pct": -7.13
     },
     {
-      "avg_volume": 8788601,
+      "avg_volume": 8792380,
       "currency": "USD",
       "day_pct": -1.45,
-      "dollar_volume": 1714369630,
+      "dollar_volume": 1715050746,
       "month_base": 193.56,
       "month_pct": -6.89,
       "name": "Salesforce, Inc.",
@@ -435,10 +435,10 @@
       "week_pct": -9.07
     },
     {
-      "avg_volume": 16417427,
+      "avg_volume": 16466260,
       "currency": "USD",
       "day_pct": -3.75,
-      "dollar_volume": 1529309356,
+      "dollar_volume": 1533433753,
       "month_base": 90.68,
       "month_pct": -6.86,
       "name": "ServiceNow, Inc.",
@@ -447,10 +447,10 @@
       "week_pct": -8.99
     },
     {
-      "avg_volume": 1518306,
+      "avg_volume": 1518305,
       "currency": "USD",
       "day_pct": 0.19,
-      "dollar_volume": 337540841,
+      "dollar_volume": 337540725,
       "month_base": 206.69,
       "month_pct": -6.47,
       "name": "Williams-Sonoma, Inc.",
@@ -459,10 +459,10 @@
       "week_pct": -9.18
     },
     {
-      "avg_volume": 6355089,
+      "avg_volume": 6357475,
       "currency": "USD",
       "day_pct": 2.16,
-      "dollar_volume": 247261262,
+      "dollar_volume": 247348018,
       "month_base": 38.77,
       "month_pct": -6.22,
       "name": "Las Vegas Sands Corp.",
@@ -471,10 +471,10 @@
       "week_pct": -11.64
     },
     {
-      "avg_volume": 3431988,
+      "avg_volume": 3435415,
       "currency": "USD",
       "day_pct": -4.13,
-      "dollar_volume": 497790687,
+      "dollar_volume": 498258246,
       "month_base": 144.98,
       "month_pct": -5.88,
       "name": "Atlassian Corporation",
@@ -1031,10 +1031,10 @@
   },
   "popular": [
     {
-      "avg_volume": 380487603,
+      "avg_volume": 381135885,
       "currency": "USD",
       "day_pct": -7.81,
-      "dollar_volume": 59744891759,
+      "dollar_volume": 59834879824,
       "month_base": 152.55,
       "month_pct": -9.01,
       "name": "NVIDIA Corporation",
@@ -1043,10 +1043,10 @@
       "week_pct": -7.76
     },
     {
-      "avg_volume": 36588505,
+      "avg_volume": 36628055,
       "currency": "USD",
       "day_pct": -4.47,
-      "dollar_volume": 25625894590,
+      "dollar_volume": 25654650277,
       "month_base": 690.46,
       "month_pct": 5.3,
       "name": "Micron Technology, Inc.",
@@ -1055,10 +1055,10 @@
       "week_pct": 12.39
     },
     {
-      "avg_volume": 43128040,
+      "avg_volume": 43143055,
       "currency": "USD",
       "day_pct": -8.01,
-      "dollar_volume": 20751282394,
+      "dollar_volume": 20758056283,
       "month_base": 427.78,
       "month_pct": 5.46,
       "name": "Advanced Micro Devices, Inc.",
@@ -1067,10 +1067,10 @@
       "week_pct": 6.27
     },
     {
-      "avg_volume": 42416238,
+      "avg_volume": 42465355,
       "currency": "USD",
       "day_pct": -0.28,
-      "dollar_volume": 14875792982,
+      "dollar_volume": 14892781165,
       "month_base": 354.0,
       "month_pct": -2.3,
       "name": "Apple Inc.",
@@ -1079,10 +1079,10 @@
       "week_pct": -3.53
     },
     {
-      "avg_volume": 27422579,
+      "avg_volume": 27438715,
       "currency": "USD",
       "day_pct": -3.66,
-      "dollar_volume": 13712209271,
+      "dollar_volume": 13719470493,
       "month_base": 487.2,
       "month_pct": -7.64,
       "name": "Microsoft Corporation",
@@ -1091,10 +1091,10 @@
       "week_pct": -8.69
     },
     {
-      "avg_volume": 31960800,
+      "avg_volume": 32003710,
       "currency": "USD",
       "day_pct": -3.32,
-      "dollar_volume": 12440276493,
+      "dollar_volume": 12457897628,
       "month_base": 413.73,
       "month_pct": -0.74,
       "name": "Tesla, Inc.",
@@ -1103,10 +1103,10 @@
       "week_pct": 2.66
     },
     {
-      "avg_volume": 121024703,
+      "avg_volume": 121119490,
       "currency": "USD",
       "day_pct": 1.33,
-      "dollar_volume": 11784344626,
+      "dollar_volume": 11794056482,
       "month_base": 89.83,
       "month_pct": 14.06,
       "name": "Sandisk Corporation",
@@ -1115,10 +1115,10 @@
       "week_pct": 20.03
     },
     {
-      "avg_volume": 45004242,
+      "avg_volume": 45044575,
       "currency": "USD",
       "day_pct": -1.65,
-      "dollar_volume": 11641017220,
+      "dollar_volume": 11651282903,
       "month_base": 258.74,
       "month_pct": -1.63,
       "name": "Amazon.com, Inc.",
@@ -1127,10 +1127,10 @@
       "week_pct": 0.16
     },
     {
-      "avg_volume": 37130368,
+      "avg_volume": 37143265,
       "currency": "USD",
       "day_pct": -2.17,
-      "dollar_volume": 10577680648,
+      "dollar_volume": 10581361295,
       "month_base": 295.16,
       "month_pct": -3.31,
       "name": "Alphabet Inc.",
@@ -1139,10 +1139,10 @@
       "week_pct": 3.79
     },
     {
-      "avg_volume": 30961172,
+      "avg_volume": 31024115,
       "currency": "USD",
       "day_pct": -7.82,
-      "dollar_volume": 10130364453,
+      "dollar_volume": 10150328809,
       "month_base": 324.3,
       "month_pct": -2.2,
       "name": "Broadcom Inc.",
@@ -1151,10 +1151,10 @@
       "week_pct": 1.55
     },
     {
-      "avg_volume": 14825441,
+      "avg_volume": 14829880,
       "currency": "USD",
       "day_pct": -0.29,
-      "dollar_volume": 9163786365,
+      "dollar_volume": 9166563847,
       "month_base": 633.47,
       "month_pct": -1.23,
       "name": "Meta Platforms, Inc.",
@@ -1163,10 +1163,10 @@
       "week_pct": -0.52
     },
     {
-      "avg_volume": 120467863,
+      "avg_volume": 120541010,
       "currency": "USD",
       "day_pct": -7.22,
-      "dollar_volume": 6945460710,
+      "dollar_volume": 6949740517,
       "month_base": 59.2,
       "month_pct": -1.17,
       "name": "Intel Corporation",
@@ -1175,10 +1175,10 @@
       "week_pct": 1.93
     },
     {
-      "avg_volume": 24086391,
+      "avg_volume": 24104070,
       "currency": "USD",
       "day_pct": -2.08,
-      "dollar_volume": 6797594005,
+      "dollar_volume": 6802574978,
       "month_base": 291.78,
       "month_pct": -3.44,
       "name": "Alphabet Inc.",
@@ -1187,10 +1187,10 @@
       "week_pct": 3.42
     },
     {
-      "avg_volume": 17348202,
+      "avg_volume": 17385615,
       "currency": "USD",
       "day_pct": -4.69,
-      "dollar_volume": 6329996576,
+      "dollar_volume": 6343405787,
       "month_base": 365.37,
       "month_pct": -1.9,
       "name": "Taiwan Semiconductor Manufactur",
@@ -1199,10 +1199,10 @@
       "week_pct": 1.43
     },
     {
-      "avg_volume": 31288337,
+      "avg_volume": 31314740,
       "currency": "USD",
       "day_pct": -5.91,
-      "dollar_volume": 4624906509,
+      "dollar_volume": 4628917359,
       "month_base": 144.93,
       "month_pct": 4.82,
       "name": "Marvell Technology, Inc.",
@@ -1211,10 +1211,10 @@
       "week_pct": 8.09
     },
     {
-      "avg_volume": 3069346,
+      "avg_volume": 3072710,
       "currency": "USD",
       "day_pct": 2.38,
-      "dollar_volume": 4286532997,
+      "dollar_volume": 4291323568,
       "month_base": 1394.3199,
       "month_pct": 2.13,
       "name": "Eli Lilly and Company",
@@ -1223,10 +1223,10 @@
       "week_pct": 2.28
     },
     {
-      "avg_volume": 71214275,
+      "avg_volume": 71245330,
       "currency": "USD",
       "day_pct": -12.23,
-      "dollar_volume": 3543908079,
+      "dollar_volume": 3545396848,
       "month_base": 47.96,
       "month_pct": -0.04,
       "name": "CoreWeave, Inc.",
@@ -1235,10 +1235,10 @@
       "week_pct": 8.58
     },
     {
-      "avg_volume": 18292182,
+      "avg_volume": 18299260,
       "currency": "USD",
       "day_pct": -5.14,
-      "dollar_volume": 3424745986,
+      "dollar_volume": 3426271473,
       "month_base": 192.42,
       "month_pct": 12.0,
       "name": "Bloom Energy Corporation",
@@ -1247,10 +1247,10 @@
       "week_pct": 32.2
     },
     {
-      "avg_volume": 20734857,
+      "avg_volume": 20742520,
       "currency": "USD",
       "day_pct": -2.12,
-      "dollar_volume": 3424213846,
+      "dollar_volume": 3425577256,
       "month_base": 168.39,
       "month_pct": 5.66,
       "name": "Palantir Technologies Inc.",
@@ -1259,10 +1259,10 @@
       "week_pct": 3.34
     },
     {
-      "avg_volume": 10403731,
+      "avg_volume": 10407415,
       "currency": "USD",
       "day_pct": -5.59,
-      "dollar_volume": 3396720296,
+      "dollar_volume": 3398028831,
       "month_base": 328.4,
       "month_pct": 8.15,
       "name": "Dell Technologies Inc.",
@@ -1271,10 +1271,10 @@
       "week_pct": 12.06
     },
     {
-      "avg_volume": 30243166,
+      "avg_volume": 30278955,
       "currency": "USD",
       "day_pct": -9.44,
-      "dollar_volume": 3386195643,
+      "dollar_volume": 3389685796,
       "month_base": 110.44,
       "month_pct": -11.7,
       "name": "Oracle Corporation",
@@ -1283,10 +1283,10 @@
       "week_pct": -8.97
     },
     {
-      "avg_volume": 8905536,
+      "avg_volume": 8907440,
       "currency": "USD",
       "day_pct": 1.02,
-      "dollar_volume": 3292431888,
+      "dollar_volume": 3293320104,
       "month_base": 403.96,
       "month_pct": 15.51,
       "name": "Palo Alto Networks, Inc.",
@@ -1295,10 +1295,10 @@
       "week_pct": 27.22
     },
     {
-      "avg_volume": 4034180,
+      "avg_volume": 4035965,
       "currency": "USD",
       "day_pct": -6.68,
-      "dollar_volume": 3122188527,
+      "dollar_volume": 3123590252,
       "month_base": 776.26,
       "month_pct": 1.15,
       "name": "GE Vernova Inc.",
@@ -1307,10 +1307,10 @@
       "week_pct": 6.78
     },
     {
-      "avg_volume": 24171323,
+      "avg_volume": 24210355,
       "currency": "USD",
       "day_pct": 0.57,
-      "dollar_volume": 3090950354,
+      "dollar_volume": 3095898019,
       "month_base": 130.03,
       "month_pct": -2.51,
       "name": "Walmart Inc.",
@@ -1319,10 +1319,10 @@
       "week_pct": -4.78
     },
     {
-      "avg_volume": 8569577,
+      "avg_volume": 8573740,
       "currency": "USD",
       "day_pct": -6.53,
-      "dollar_volume": 2943389318,
+      "dollar_volume": 2944728155,
       "month_base": 331.63,
       "month_pct": -3.02,
       "name": "Applied Materials, Inc.",
@@ -1331,10 +1331,10 @@
       "week_pct": -0.14
     },
     {
-      "avg_volume": 12694943,
+      "avg_volume": 12708155,
       "currency": "USD",
       "day_pct": -1.59,
-      "dollar_volume": 2912914973,
+      "dollar_volume": 2916446793,
       "month_base": 235.24,
       "month_pct": 13.63,
       "name": "CrowdStrike Holdings, Inc.",
@@ -1343,10 +1343,10 @@
       "week_pct": 23.07
     },
     {
-      "avg_volume": 6742990,
+      "avg_volume": 6743345,
       "currency": "USD",
       "day_pct": 0.15,
-      "dollar_volume": 2836817426,
+      "dollar_volume": 2836970528,
       "month_base": 428.75,
       "month_pct": 0.52,
       "name": "Visa Inc.",
@@ -1355,10 +1355,10 @@
       "week_pct": 0.33
     },
     {
-      "avg_volume": 4871655,
+      "avg_volume": 4873775,
       "currency": "USD",
       "day_pct": 1.3,
-      "dollar_volume": 2820159268,
+      "dollar_volume": 2821392944,
       "month_base": 574.12,
       "month_pct": 1.36,
       "name": "Berkshire Hathaway Inc. New",
@@ -1367,22 +1367,10 @@
       "week_pct": 0.2
     },
     {
-      "avg_volume": 7754773,
-      "currency": "USD",
-      "day_pct": -0.22,
-      "dollar_volume": 2786776933,
-      "month_base": 355.13,
-      "month_pct": 1.98,
-      "name": "UnitedHealth Group Incorporated",
-      "price": 362.16,
-      "symbol": "UNH",
-      "week_pct": 3.06
-    },
-    {
-      "avg_volume": 2552068,
+      "avg_volume": 2560465,
       "currency": "USD",
       "day_pct": 0.89,
-      "dollar_volume": 2784373730,
+      "dollar_volume": 2793652807,
       "month_base": 1079.73,
       "month_pct": 2.34,
       "name": "Costco Wholesale Corporation",
@@ -1391,10 +1379,22 @@
       "week_pct": 0.66
     },
     {
-      "avg_volume": 13414940,
+      "avg_volume": 7753310,
+      "currency": "USD",
+      "day_pct": -0.22,
+      "dollar_volume": 2786247057,
+      "month_base": 355.13,
+      "month_pct": 1.98,
+      "name": "UnitedHealth Group Incorporated",
+      "price": 362.16,
+      "symbol": "UNH",
+      "week_pct": 3.06
+    },
+    {
+      "avg_volume": 13419720,
       "currency": "USD",
       "day_pct": -6.85,
-      "dollar_volume": 2755051820,
+      "dollar_volume": 2755991129,
       "month_base": 198.08,
       "month_pct": -0.8,
       "name": "Lam Research Corporation",
@@ -1403,10 +1403,10 @@
       "week_pct": 1.98
     },
     {
-      "avg_volume": 4779318,
+      "avg_volume": 4783045,
       "currency": "USD",
       "day_pct": -5.68,
-      "dollar_volume": 2669478527,
+      "dollar_volume": 2671632075,
       "month_base": 550.74,
       "month_pct": 4.93,
       "name": "Lumentum Holdings Inc.",
@@ -1415,10 +1415,10 @@
       "week_pct": 12.29
     },
     {
-      "avg_volume": 1822049,
+      "avg_volume": 1822265,
       "currency": "USD",
       "day_pct": -3.28,
-      "dollar_volume": 2520181499,
+      "dollar_volume": 2520467077,
       "month_base": 1316.13,
       "month_pct": 0.55,
       "name": "ASML Holding N.V. - New York Re",
@@ -1427,10 +1427,10 @@
       "week_pct": -0.19
     },
     {
-      "avg_volume": 4790751,
+      "avg_volume": 4792660,
       "currency": "USD",
       "day_pct": -6.63,
-      "dollar_volume": 2490747355,
+      "dollar_volume": 2491784252,
       "month_base": 563.59,
       "month_pct": -3.63,
       "name": "Seagate Technology Holdings PLC",
@@ -1439,10 +1439,10 @@
       "week_pct": 6.57
     },
     {
-      "avg_volume": 28681965,
+      "avg_volume": 28772605,
       "currency": "USD",
       "day_pct": -9.24,
-      "dollar_volume": 2469471760,
+      "dollar_volume": 2475308998,
       "month_base": 79.55,
       "month_pct": -19.04,
       "name": "Strategy Inc",
@@ -1451,10 +1451,10 @@
       "week_pct": -21.1
     },
     {
-      "avg_volume": 8289207,
+      "avg_volume": 8312475,
       "currency": "USD",
       "day_pct": -4.22,
-      "dollar_volume": 2364612875,
+      "dollar_volume": 2371178900,
       "month_base": 284.44,
       "month_pct": -0.79,
       "name": "Texas Instruments Incorporated",
@@ -1463,10 +1463,10 @@
       "week_pct": 0.12
     },
     {
-      "avg_volume": 10065258,
+      "avg_volume": 10066210,
       "currency": "USD",
       "day_pct": 3.0,
-      "dollar_volume": 2362407615,
+      "dollar_volume": 2362648807,
       "month_base": 243.8,
       "month_pct": 3.91,
       "name": "Moderna, Inc.",
@@ -1475,10 +1475,10 @@
       "week_pct": 10.8
     },
     {
-      "avg_volume": 14256019,
+      "avg_volume": 14278820,
       "currency": "USD",
       "day_pct": 0.58,
-      "dollar_volume": 2319578041,
+      "dollar_volume": 2323278660,
       "month_base": 161.5,
       "month_pct": 0.5,
       "name": "ExxonMobil Holdings Corporation",
@@ -1487,10 +1487,10 @@
       "week_pct": 1.32
     },
     {
-      "avg_volume": 23107987,
+      "avg_volume": 23201465,
       "currency": "USD",
       "day_pct": 0.37,
-      "dollar_volume": 2272040483,
+      "dollar_volume": 2282272607,
       "month_base": 98.13,
       "month_pct": 11.55,
       "name": "Cisco Systems, Inc.",
@@ -1499,10 +1499,10 @@
       "week_pct": 12.8
     },
     {
-      "avg_volume": 8234856,
+      "avg_volume": 8262000,
       "currency": "USD",
       "day_pct": 1.48,
-      "dollar_volume": 2257385386,
+      "dollar_volume": 2264667837,
       "month_base": 270.96,
       "month_pct": -0.99,
       "name": "Johnson & Johnson",
@@ -1511,10 +1511,10 @@
       "week_pct": -2.62
     },
     {
-      "avg_volume": 10146090,
+      "avg_volume": 10173380,
       "currency": "USD",
       "day_pct": -9.53,
-      "dollar_volume": 2240694950,
+      "dollar_volume": 2247361872,
       "month_base": 242.64,
       "month_pct": 0.68,
       "name": "Coherent Corp.",
@@ -1523,10 +1523,10 @@
       "week_pct": 9.16
     },
     {
-      "avg_volume": 37065136,
+      "avg_volume": 37083870,
       "currency": "USD",
       "day_pct": -3.01,
-      "dollar_volume": 2236893894,
+      "dollar_volume": 2237980103,
       "month_base": 61.58,
       "month_pct": -5.85,
       "name": "Netflix, Inc.",
@@ -1535,10 +1535,10 @@
       "week_pct": -4.84
     },
     {
-      "avg_volume": 13340108,
+      "avg_volume": 13342740,
       "currency": "USD",
       "day_pct": -4.18,
-      "dollar_volume": 2230524236,
+      "dollar_volume": 2230950525,
       "month_base": 170.73,
       "month_pct": -5.13,
       "name": "QUALCOMM Incorporated",
@@ -1547,10 +1547,10 @@
       "week_pct": -9.65
     },
     {
-      "avg_volume": 6699976,
+      "avg_volume": 6727185,
       "currency": "USD",
       "day_pct": -0.95,
-      "dollar_volume": 2184690978,
+      "dollar_volume": 2193339374,
       "month_base": 322.31,
       "month_pct": -1.38,
       "name": "JP Morgan Chase & Co.",
@@ -1559,10 +1559,10 @@
       "week_pct": -1.58
     },
     {
-      "avg_volume": 7282246,
+      "avg_volume": 7301760,
       "currency": "USD",
       "day_pct": -4.29,
-      "dollar_volume": 2149472060,
+      "dollar_volume": 2155631365,
       "month_base": 321.63,
       "month_pct": -1.86,
       "name": "Western Digital Corporation",
@@ -1571,10 +1571,10 @@
       "week_pct": 8.06
     },
     {
-      "avg_volume": 5883691,
+      "avg_volume": 5884235,
       "currency": "USD",
       "day_pct": -4.32,
-      "dollar_volume": 2127455776,
+      "dollar_volume": 2127646260,
       "month_base": 350.87,
       "month_pct": -0.22,
       "name": "Analog Devices, Inc.",
@@ -1583,10 +1583,10 @@
       "week_pct": 1.18
     },
     {
-      "avg_volume": 2465131,
+      "avg_volume": 2473970,
       "currency": "USD",
       "day_pct": -2.74,
-      "dollar_volume": 2093336521,
+      "dollar_volume": 2100579917,
       "month_base": 830.53,
       "month_pct": -1.33,
       "name": "Goldman Sachs Group, Inc. (The)",
@@ -1595,10 +1595,10 @@
       "week_pct": 0.82
     },
     {
-      "avg_volume": 3577855,
+      "avg_volume": 3580560,
       "currency": "USD",
       "day_pct": -1.62,
-      "dollar_volume": 2032338408,
+      "dollar_volume": 2033924904,
       "month_base": 572.28,
       "month_pct": 2.47,
       "name": "Caterpillar, Inc.",
@@ -1607,10 +1607,10 @@
       "week_pct": 4.4
     },
     {
-      "avg_volume": 13502757,
+      "avg_volume": 13525800,
       "currency": "USD",
       "day_pct": -5.6,
-      "dollar_volume": 1953335533,
+      "dollar_volume": 1956691790,
       "month_base": 145.97,
       "month_pct": -0.22,
       "name": "KLA Corporation",
@@ -1619,10 +1619,10 @@
       "week_pct": 3.4
     },
     {
-      "avg_volume": 19971416,
+      "avg_volume": 20094870,
       "currency": "USD",
       "day_pct": 0.92,
-      "dollar_volume": 1930653244,
+      "dollar_volume": 1942470285,
       "month_base": 95.94,
       "month_pct": -0.23,
       "name": "Coca-Cola Company (The)",
@@ -1631,10 +1631,10 @@
       "week_pct": -1.72
     },
     {
-      "avg_volume": 4812462,
+      "avg_volume": 4815580,
       "currency": "USD",
       "day_pct": -3.33,
-      "dollar_volume": 1907150262,
+      "dollar_volume": 1908358359,
       "month_base": 408.9,
       "month_pct": -5.24,
       "name": "Applovin Corporation",
@@ -1643,10 +1643,10 @@
       "week_pct": -2.94
     },
     {
-      "avg_volume": 2822892,
+      "avg_volume": 2826675,
       "currency": "USD",
       "day_pct": 0.18,
-      "dollar_volume": 1843216491,
+      "dollar_volume": 1845743662,
       "month_base": 663.77,
       "month_pct": 0.65,
       "name": "Mastercard Incorporated",
@@ -1655,10 +1655,10 @@
       "week_pct": 0.16
     },
     {
-      "avg_volume": 5051357,
+      "avg_volume": 5066590,
       "currency": "USD",
       "day_pct": 0.54,
-      "dollar_volume": 1763366518,
+      "dollar_volume": 1768801643,
       "month_base": 355.29,
       "month_pct": 0.42,
       "name": "Home Depot, Inc. (The)",
@@ -1667,10 +1667,10 @@
       "week_pct": -1.48
     },
     {
-      "avg_volume": 8231497,
+      "avg_volume": 8241545,
       "currency": "USD",
       "day_pct": -0.01,
-      "dollar_volume": 1743637390,
+      "dollar_volume": 1745770681,
       "month_base": 211.99,
       "month_pct": 0.15,
       "name": "Chevron Corporation",
@@ -1679,10 +1679,10 @@
       "week_pct": -0.07
     },
     {
-      "avg_volume": 8788601,
+      "avg_volume": 8792380,
       "currency": "USD",
       "day_pct": -1.45,
-      "dollar_volume": 1714369630,
+      "dollar_volume": 1715050746,
       "month_base": 193.56,
       "month_pct": -6.89,
       "name": "Salesforce, Inc.",
@@ -1691,10 +1691,10 @@
       "week_pct": -9.07
     },
     {
-      "avg_volume": 33596408,
+      "avg_volume": 33720360,
       "currency": "USD",
       "day_pct": -1.45,
-      "dollar_volume": 1640187869,
+      "dollar_volume": 1645988813,
       "month_base": 48.64,
       "month_pct": -3.78,
       "name": "Bank of America Corporation",
@@ -1703,22 +1703,10 @@
       "week_pct": -4.63
     },
     {
-      "avg_volume": 5647590,
-      "currency": "USD",
-      "day_pct": 3.38,
-      "dollar_volume": 1611359193,
-      "month_base": 291.21,
-      "month_pct": 0.68,
-      "name": "Snowflake Inc.",
-      "price": 293.19,
-      "symbol": "SNOW",
-      "week_pct": 6.12
-    },
-    {
-      "avg_volume": 8664659,
+      "avg_volume": 8708485,
       "currency": "USD",
       "day_pct": -2.54,
-      "dollar_volume": 1610081250,
+      "dollar_volume": 1618673259,
       "month_base": 182.13,
       "month_pct": 7.64,
       "name": "Arista Networks, Inc.",
@@ -1727,10 +1715,22 @@
       "week_pct": 12.2
     },
     {
-      "avg_volume": 5469530,
+      "avg_volume": 5648450,
+      "currency": "USD",
+      "day_pct": 3.38,
+      "dollar_volume": 1611611351,
+      "month_base": 291.21,
+      "month_pct": 0.68,
+      "name": "Snowflake Inc.",
+      "price": 293.19,
+      "symbol": "SNOW",
+      "week_pct": 6.12
+    },
+    {
+      "avg_volume": 5495390,
       "currency": "USD",
       "day_pct": 1.38,
-      "dollar_volume": 1589731635,
+      "dollar_volume": 1597219513,
       "month_base": 291.1,
       "month_pct": -0.53,
       "name": "AbbVie Inc.",
@@ -1739,10 +1739,10 @@
       "week_pct": -0.8
     },
     {
-      "avg_volume": 9081174,
+      "avg_volume": 9149085,
       "currency": "USD",
       "day_pct": 0.42,
-      "dollar_volume": 1553347960,
+      "dollar_volume": 1565292217,
       "month_base": 172.96,
       "month_pct": 1.69,
       "name": "Procter & Gamble Company (The)",
@@ -1751,10 +1751,10 @@
       "week_pct": 1.75
     },
     {
-      "avg_volume": 16417427,
+      "avg_volume": 16466260,
       "currency": "USD",
       "day_pct": -3.75,
-      "dollar_volume": 1529309356,
+      "dollar_volume": 1533433753,
       "month_base": 90.68,
       "month_pct": -6.86,
       "name": "ServiceNow, Inc.",
@@ -1763,22 +1763,10 @@
       "week_pct": -8.99
     },
     {
-      "avg_volume": 11913088,
-      "currency": "USD",
-      "day_pct": 0.06,
-      "dollar_volume": 1468568048,
-      "month_base": 128.59,
-      "month_pct": 1.12,
-      "name": "Walt Disney Company (The)",
-      "price": 130.03,
-      "symbol": "DIS",
-      "week_pct": 2.19
-    },
-    {
-      "avg_volume": 10318903,
+      "avg_volume": 10416860,
       "currency": "USD",
       "day_pct": 1.27,
-      "dollar_volume": 1459924727,
+      "dollar_volume": 1474085420,
       "month_base": 142.16,
       "month_pct": 1.69,
       "name": "Merck & Company, Inc.",
@@ -1787,10 +1775,22 @@
       "week_pct": 2.29
     },
     {
-      "avg_volume": 4546636,
+      "avg_volume": 11946335,
+      "currency": "USD",
+      "day_pct": 0.06,
+      "dollar_volume": 1472891221,
+      "month_base": 128.59,
+      "month_pct": 1.12,
+      "name": "Walt Disney Company (The)",
+      "price": 130.03,
+      "symbol": "DIS",
+      "week_pct": 2.19
+    },
+    {
+      "avg_volume": 4548190,
       "currency": "USD",
       "day_pct": 2.77,
-      "dollar_volume": 1426199729,
+      "dollar_volume": 1426796672,
       "month_base": 331.75,
       "month_pct": 15.75,
       "name": "Cloudflare, Inc.",
@@ -1799,10 +1799,10 @@
       "week_pct": 29.39
     },
     {
-      "avg_volume": 19447574,
+      "avg_volume": 19459260,
       "currency": "USD",
       "day_pct": -5.66,
-      "dollar_volume": 1403744666,
+      "dollar_volume": 1404551698,
       "month_base": 69.31,
       "month_pct": -0.36,
       "name": "Robinhood Markets, Inc.",
@@ -1811,10 +1811,10 @@
       "week_pct": 1.68
     },
     {
-      "avg_volume": 4870626,
+      "avg_volume": 4874900,
       "currency": "USD",
       "day_pct": 1.3,
-      "dollar_volume": 1349492876,
+      "dollar_volume": 1350709555,
       "month_base": 278.42,
       "month_pct": 2.23,
       "name": "McDonald's Corporation",
@@ -1823,10 +1823,10 @@
       "week_pct": 0.71
     },
     {
-      "avg_volume": 5260712,
+      "avg_volume": 5261105,
       "currency": "USD",
       "day_pct": -6.35,
-      "dollar_volume": 1348597306,
+      "dollar_volume": 1348702919,
       "month_base": 257.75,
       "month_pct": 4.21,
       "name": "NXP Semiconductors N.V.",
@@ -1835,10 +1835,10 @@
       "week_pct": 6.09
     },
     {
-      "avg_volume": 3978512,
+      "avg_volume": 3979575,
       "currency": "USD",
       "day_pct": -0.8,
-      "dollar_volume": 1304506247,
+      "dollar_volume": 1304864371,
       "month_base": 331.7,
       "month_pct": 1.54,
       "name": "GE Aerospace",
@@ -1847,22 +1847,10 @@
       "week_pct": 3.98
     },
     {
-      "avg_volume": 983600,
-      "currency": "USD",
-      "day_pct": -8.12,
-      "dollar_volume": 1293649974,
-      "month_base": 1315.85,
-      "month_pct": 1.82,
-      "name": "Monolithic Power Systems, Inc.",
-      "price": 1339.74,
-      "symbol": "MPWR",
-      "week_pct": 5.91
-    },
-    {
-      "avg_volume": 1858324,
+      "avg_volume": 1871230,
       "currency": "USD",
       "day_pct": 1.64,
-      "dollar_volume": 1291691679,
+      "dollar_volume": 1300802071,
       "month_base": 687.9,
       "month_pct": 2.62,
       "name": "Thermo Fisher Scientific Inc",
@@ -1871,10 +1859,22 @@
       "week_pct": 3.35
     },
     {
-      "avg_volume": 2745850,
+      "avg_volume": 984320,
+      "currency": "USD",
+      "day_pct": -8.12,
+      "dollar_volume": 1294614720,
+      "month_base": 1315.85,
+      "month_pct": 1.82,
+      "name": "Monolithic Power Systems, Inc.",
+      "price": 1339.74,
+      "symbol": "MPWR",
+      "week_pct": 5.91
+    },
+    {
+      "avg_volume": 2746430,
       "currency": "USD",
       "day_pct": 1.64,
-      "dollar_volume": 1269811471,
+      "dollar_volume": 1270092949,
       "month_base": 466.52,
       "month_pct": 4.04,
       "name": "Amgen Inc.",
@@ -1883,10 +1883,10 @@
       "week_pct": 2.38
     },
     {
-      "avg_volume": 6662289,
+      "avg_volume": 6673140,
       "currency": "USD",
       "day_pct": -6.81,
-      "dollar_volume": 1261906745,
+      "dollar_volume": 1263985184,
       "month_base": 187.74,
       "month_pct": 2.02,
       "name": "Vertiv Holdings, LLC",
@@ -1895,10 +1895,10 @@
       "week_pct": 7.18
     },
     {
-      "avg_volume": 5690914,
+      "avg_volume": 5693555,
       "currency": "USD",
       "day_pct": 1.39,
-      "dollar_volume": 1251960820,
+      "dollar_volume": 1252574454,
       "month_base": 237.61,
       "month_pct": -2.2,
       "name": "Take-Two Interactive Software, ",
@@ -1907,10 +1907,10 @@
       "week_pct": 0.94
     },
     {
-      "avg_volume": 8781555,
+      "avg_volume": 8795950,
       "currency": "USD",
       "day_pct": -0.96,
-      "dollar_volume": 1248100791,
+      "dollar_volume": 1250089790,
       "month_base": 142.19,
       "month_pct": -2.83,
       "name": "Pepsico, Inc.",
@@ -1919,10 +1919,10 @@
       "week_pct": -4.45
     },
     {
-      "avg_volume": 5016877,
+      "avg_volume": 5018155,
       "currency": "USD",
       "day_pct": -1.48,
-      "dollar_volume": 1238575911,
+      "dollar_volume": 1238921696,
       "month_base": 245.24,
       "month_pct": 10.34,
       "name": "International Business Machines",
@@ -1931,10 +1931,10 @@
       "week_pct": 9.08
     },
     {
-      "avg_volume": 10112074,
+      "avg_volume": 10113370,
       "currency": "USD",
       "day_pct": -0.88,
-      "dollar_volume": 1189209527,
+      "dollar_volume": 1189360680,
       "month_base": 117.12,
       "month_pct": -0.45,
       "name": "Citigroup, Inc.",
@@ -1943,10 +1943,10 @@
       "week_pct": 0.87
     },
     {
-      "avg_volume": 17739751,
+      "avg_volume": 17741395,
       "currency": "USD",
       "day_pct": -1.19,
-      "dollar_volume": 1187661932,
+      "dollar_volume": 1187768053,
       "month_base": 65.84,
       "month_pct": -1.94,
       "name": "Uber Technologies, Inc.",
@@ -1955,10 +1955,10 @@
       "week_pct": -3.11
     },
     {
-      "avg_volume": 14982251,
+      "avg_volume": 14983080,
       "currency": "USD",
       "day_pct": -3.35,
-      "dollar_volume": 1162191722,
+      "dollar_volume": 1162257455,
       "month_base": 79.28,
       "month_pct": 0.06,
       "name": "Amphenol Corporation",
@@ -1967,10 +1967,10 @@
       "week_pct": 5.58
     },
     {
-      "avg_volume": 8406407,
+      "avg_volume": 8409705,
       "currency": "USD",
       "day_pct": 0.95,
-      "dollar_volume": 1158258879,
+      "dollar_volume": 1158716754,
       "month_base": 138.75,
       "month_pct": 0.06,
       "name": "TJX Companies, Inc. (The)",
@@ -1979,10 +1979,10 @@
       "week_pct": -3.44
     },
     {
-      "avg_volume": 12835670,
+      "avg_volume": 12840435,
       "currency": "USD",
       "day_pct": -2.15,
-      "dollar_volume": 1155183554,
+      "dollar_volume": 1155590411,
       "month_base": 88.03,
       "month_pct": -3.01,
       "name": "Alibaba Group Holding Limited",
@@ -1991,10 +1991,10 @@
       "week_pct": -4.79
     },
     {
-      "avg_volume": 6069985,
+      "avg_volume": 6092115,
       "currency": "USD",
       "day_pct": 1.37,
-      "dollar_volume": 1145471929,
+      "dollar_volume": 1149690435,
       "month_base": 182.96,
       "month_pct": 4.19,
       "name": "Philip Morris International Inc",
@@ -2003,34 +2003,10 @@
       "week_pct": 1.5
     },
     {
-      "avg_volume": 6662037,
-      "currency": "USD",
-      "day_pct": -2.35,
-      "dollar_volume": 1117378358,
-      "month_base": 171.02,
-      "month_pct": -0.89,
-      "name": "Boeing Company (The)",
-      "price": 169.49,
-      "symbol": "BA",
-      "week_pct": 1.35
-    },
-    {
-      "avg_volume": 2146521,
-      "currency": "USD",
-      "day_pct": 0.15,
-      "dollar_volume": 1116748307,
-      "month_base": 530.34,
-      "month_pct": -0.27,
-      "name": "Linde plc",
-      "price": 528.92,
-      "symbol": "LIN",
-      "week_pct": -0.69
-    },
-    {
-      "avg_volume": 6310305,
+      "avg_volume": 6362140,
       "currency": "USD",
       "day_pct": -2.2,
-      "dollar_volume": 1115193469,
+      "dollar_volume": 1124000176,
       "month_base": 172.13,
       "month_pct": -1.3,
       "name": "Morgan Stanley",
@@ -2039,10 +2015,34 @@
       "week_pct": -0.57
     },
     {
-      "avg_volume": 42453273,
+      "avg_volume": 2152155,
+      "currency": "USD",
+      "day_pct": 0.15,
+      "dollar_volume": 1119728295,
+      "month_base": 530.34,
+      "month_pct": -0.27,
+      "name": "Linde plc",
+      "price": 528.92,
+      "symbol": "LIN",
+      "week_pct": -0.69
+    },
+    {
+      "avg_volume": 6663595,
+      "currency": "USD",
+      "day_pct": -2.35,
+      "dollar_volume": 1117642483,
+      "month_base": 171.02,
+      "month_pct": -0.89,
+      "name": "Boeing Company (The)",
+      "price": 169.49,
+      "symbol": "BA",
+      "week_pct": 1.35
+    },
+    {
+      "avg_volume": 42485215,
       "currency": "USD",
       "day_pct": -5.4,
-      "dollar_volume": 1085941066,
+      "dollar_volume": 1086724603,
       "month_base": 23.78,
       "month_pct": 3.15,
       "name": "Super Micro Computer, Inc.",
@@ -2051,10 +2051,10 @@
       "week_pct": 3.24
     },
     {
-      "avg_volume": 4461116,
+      "avg_volume": 4464290,
       "currency": "USD",
       "day_pct": 2.78,
-      "dollar_volume": 1072200705,
+      "dollar_volume": 1073015133,
       "month_base": 238.35,
       "month_pct": 7.67,
       "name": "Accenture plc",
@@ -2063,10 +2063,10 @@
       "week_pct": 6.12
     },
     {
-      "avg_volume": 9655906,
+      "avg_volume": 9676690,
       "currency": "USD",
       "day_pct": -6.22,
-      "dollar_volume": 1069932308,
+      "dollar_volume": 1071830334,
       "month_base": 103.91,
       "month_pct": -12.12,
       "name": "Coinbase Global, Inc.",
@@ -2075,10 +2075,10 @@
       "week_pct": -14.69
     },
     {
-      "avg_volume": 17596129,
+      "avg_volume": 17620735,
       "currency": "USD",
       "day_pct": -6.49,
-      "dollar_volume": 1055931685,
+      "dollar_volume": 1057469582,
       "month_base": 61.94,
       "month_pct": 0.9,
       "name": "Microchip Technology Incorporat",
@@ -2087,10 +2087,10 @@
       "week_pct": 3.53
     },
     {
-      "avg_volume": 6000574,
+      "avg_volume": 6003795,
       "currency": "USD",
       "day_pct": -10.15,
-      "dollar_volume": 1053203523,
+      "dollar_volume": 1053723425,
       "month_base": 171.32,
       "month_pct": -5.8,
       "name": "Arm Holdings plc",
@@ -2099,22 +2099,10 @@
       "week_pct": -5.92
     },
     {
-      "avg_volume": 3509799,
-      "currency": "USD",
-      "day_pct": 1.52,
-      "dollar_volume": 1037025365,
-      "month_base": 270.54,
-      "month_pct": 2.26,
-      "name": "Intuit Inc.",
-      "price": 276.65,
-      "symbol": "INTU",
-      "week_pct": 1.73
-    },
-    {
-      "avg_volume": 6010058,
+      "avg_volume": 6096750,
       "currency": "USD",
       "day_pct": 1.82,
-      "dollar_volume": 1032547741,
+      "dollar_volume": 1047711906,
       "month_base": 175.06,
       "month_pct": -0.08,
       "name": "Gilead Sciences, Inc.",
@@ -2123,10 +2111,22 @@
       "week_pct": -1.18
     },
     {
-      "avg_volume": 11860187,
+      "avg_volume": 3527175,
+      "currency": "USD",
+      "day_pct": 1.52,
+      "dollar_volume": 1041832559,
+      "month_base": 270.54,
+      "month_pct": 2.26,
+      "name": "Intuit Inc.",
+      "price": 276.65,
+      "symbol": "INTU",
+      "week_pct": 1.73
+    },
+    {
+      "avg_volume": 11947140,
       "currency": "USD",
       "day_pct": 0.87,
-      "dollar_volume": 998938056,
+      "dollar_volume": 1006420341,
       "month_base": 82.55,
       "month_pct": 4.24,
       "name": "CVS Health Corporation",
@@ -2135,10 +2135,10 @@
       "week_pct": 4.16
     },
     {
-      "avg_volume": 2941356,
+      "avg_volume": 2943000,
       "currency": "USD",
       "day_pct": -3.72,
-      "dollar_volume": 996800941,
+      "dollar_volume": 997364574,
       "month_base": 330.46,
       "month_pct": 3.73,
       "name": "Eaton Corporation, PLC",
@@ -2147,10 +2147,10 @@
       "week_pct": 5.17
     },
     {
-      "avg_volume": 3779422,
+      "avg_volume": 3780040,
       "currency": "USD",
       "day_pct": -5.86,
-      "dollar_volume": 972110610,
+      "dollar_volume": 972263992,
       "month_base": 239.7,
       "month_pct": 3.48,
       "name": "Constellation Energy Corporatio",
@@ -2159,10 +2159,10 @@
       "week_pct": 4.18
     },
     {
-      "avg_volume": 8882051,
+      "avg_volume": 8886285,
       "currency": "USD",
       "day_pct": -5.6,
-      "dollar_volume": 970648361,
+      "dollar_volume": 971126467,
       "month_base": 108.6,
       "month_pct": 3.99,
       "name": "Corning Incorporated",
@@ -2171,10 +2171,10 @@
       "week_pct": 7.47
     },
     {
-      "avg_volume": 6934692,
+      "avg_volume": 6939990,
       "currency": "USD",
       "day_pct": 0.53,
-      "dollar_volume": 967641280,
+      "dollar_volume": 968391855,
       "month_base": 136.86,
       "month_pct": 3.51,
       "name": "Shopify Inc.",
@@ -2183,10 +2183,10 @@
       "week_pct": -0.08
     },
     {
-      "avg_volume": 17324663,
+      "avg_volume": 17331235,
       "currency": "USD",
       "day_pct": -6.98,
-      "dollar_volume": 965223987,
+      "dollar_volume": 965591539,
       "month_base": 54.27,
       "month_pct": 3.06,
       "name": "Rocket Lab Corporation",
@@ -2195,22 +2195,10 @@
       "week_pct": 9.93
     },
     {
-      "avg_volume": 5249240,
-      "currency": "USD",
-      "day_pct": -0.94,
-      "dollar_volume": 954660511,
-      "month_base": 178.11,
-      "month_pct": 1.32,
-      "name": "Airbnb, Inc.",
-      "price": 180.46,
-      "symbol": "ABNB",
-      "week_pct": 0.73
-    },
-    {
-      "avg_volume": 6207309,
+      "avg_volume": 6299790,
       "currency": "USD",
       "day_pct": 1.74,
-      "dollar_volume": 948044523,
+      "dollar_volume": 961962906,
       "month_base": 149.9,
       "month_pct": 0.4,
       "name": "Booking Holdings Inc. Common St",
@@ -2219,10 +2207,22 @@
       "week_pct": 0.07
     },
     {
-      "avg_volume": 42237400,
+      "avg_volume": 5250565,
+      "currency": "USD",
+      "day_pct": -0.94,
+      "dollar_volume": 954899585,
+      "month_base": 178.11,
+      "month_pct": 1.32,
+      "name": "Airbnb, Inc.",
+      "price": 180.46,
+      "symbol": "ABNB",
+      "week_pct": 0.73
+    },
+    {
+      "avg_volume": 42349015,
       "currency": "USD",
       "day_pct": 0.04,
-      "dollar_volume": 947715531,
+      "dollar_volume": 950271523,
       "month_base": 23.1,
       "month_pct": -0.87,
       "name": "AT&T Inc.",
@@ -2232,14 +2232,14 @@
     }
   ],
   "universe_size": 534,
-  "updated": "2026-12-04T21:32:22+00:00",
+  "updated": "2026-12-05T03:48:52+00:00",
   "week": "2026-11-30",
   "week_gainers": [
     {
-      "avg_volume": 18292182,
+      "avg_volume": 18299260,
       "currency": "USD",
       "day_pct": -5.14,
-      "dollar_volume": 3424745986,
+      "dollar_volume": 3426271473,
       "month_base": 192.42,
       "month_pct": 12.0,
       "name": "Bloom Energy Corporation",
@@ -2248,10 +2248,10 @@
       "week_pct": 32.2
     },
     {
-      "avg_volume": 4546636,
+      "avg_volume": 4548190,
       "currency": "USD",
       "day_pct": 2.77,
-      "dollar_volume": 1426199729,
+      "dollar_volume": 1426796672,
       "month_base": 331.75,
       "month_pct": 15.75,
       "name": "Cloudflare, Inc.",
@@ -2260,10 +2260,10 @@
       "week_pct": 29.39
     },
     {
-      "avg_volume": 5539839,
+      "avg_volume": 5554080,
       "currency": "USD",
       "day_pct": 8.31,
-      "dollar_volume": 763351934,
+      "dollar_volume": 765890357,
       "month_base": 144.42,
       "month_pct": 23.42,
       "name": "Fortinet, Inc.",
@@ -2272,10 +2272,10 @@
       "week_pct": 27.8
     },
     {
-      "avg_volume": 8905536,
+      "avg_volume": 8907440,
       "currency": "USD",
       "day_pct": 1.02,
-      "dollar_volume": 3292431888,
+      "dollar_volume": 3293320104,
       "month_base": 403.96,
       "month_pct": 15.51,
       "name": "Palo Alto Networks, Inc.",
@@ -2284,10 +2284,10 @@
       "week_pct": 27.22
     },
     {
-      "avg_volume": 29553022,
+      "avg_volume": 29629225,
       "currency": "USD",
       "day_pct": -10.54,
-      "dollar_volume": 853372840,
+      "dollar_volume": 855734371,
       "month_base": 26.26,
       "month_pct": 18.01,
       "name": "IonQ, Inc.",
@@ -2296,10 +2296,10 @@
       "week_pct": 24.11
     },
     {
-      "avg_volume": 12694943,
+      "avg_volume": 12708155,
       "currency": "USD",
       "day_pct": -1.59,
-      "dollar_volume": 2912914973,
+      "dollar_volume": 2916446793,
       "month_base": 235.24,
       "month_pct": 13.63,
       "name": "CrowdStrike Holdings, Inc.",
@@ -2308,10 +2308,10 @@
       "week_pct": 23.07
     },
     {
-      "avg_volume": 948922,
+      "avg_volume": 948970,
       "currency": "USD",
       "day_pct": 1.02,
-      "dollar_volume": 320728803,
+      "dollar_volume": 320747786,
       "month_base": 328.64,
       "month_pct": 20.47,
       "name": "F5, Inc.",
@@ -2320,10 +2320,10 @@
       "week_pct": 22.62
     },
     {
-      "avg_volume": 7630208,
+      "avg_volume": 7631360,
       "currency": "USD",
       "day_pct": 7.28,
-      "dollar_volume": 678146932,
+      "dollar_volume": 678272287,
       "month_base": 94.1,
       "month_pct": 15.64,
       "name": "Akamai Technologies, Inc.",
@@ -2332,10 +2332,10 @@
       "week_pct": 20.08
     },
     {
-      "avg_volume": 121024703,
+      "avg_volume": 121119490,
       "currency": "USD",
       "day_pct": 1.33,
-      "dollar_volume": 11784344626,
+      "dollar_volume": 11794056482,
       "month_base": 89.83,
       "month_pct": 14.06,
       "name": "Sandisk Corporation",
@@ -2344,10 +2344,10 @@
       "week_pct": 20.03
     },
     {
-      "avg_volume": 12421599,
+      "avg_volume": 12439825,
       "currency": "USD",
       "day_pct": -1.02,
-      "dollar_volume": 114937280,
+      "dollar_volume": 115132659,
       "month_base": 9.55,
       "month_pct": 12.25,
       "name": "BlackBerry Limited",
@@ -2356,10 +2356,10 @@
       "week_pct": 18.45
     },
     {
-      "avg_volume": 1365417,
+      "avg_volume": 1365485,
       "currency": "USD",
       "day_pct": -2.18,
-      "dollar_volume": 368730302,
+      "dollar_volume": 368750686,
       "month_base": 260.89,
       "month_pct": 15.58,
       "name": "Biogen Inc.",
@@ -2368,10 +2368,10 @@
       "week_pct": 14.13
     },
     {
-      "avg_volume": 23107987,
+      "avg_volume": 23201465,
       "currency": "USD",
       "day_pct": 0.37,
-      "dollar_volume": 2272040483,
+      "dollar_volume": 2282272607,
       "month_base": 98.13,
       "month_pct": 11.55,
       "name": "Cisco Systems, Inc.",
@@ -2380,10 +2380,10 @@
       "week_pct": 12.8
     },
     {
-      "avg_volume": 1530315,
+      "avg_volume": 1530585,
       "currency": "USD",
       "day_pct": -3.74,
-      "dollar_volume": 919864675,
+      "dollar_volume": 920041386,
       "month_base": 596.25,
       "month_pct": 9.83,
       "name": "Quanta Services, Inc.",
@@ -2392,10 +2392,10 @@
       "week_pct": 12.79
     },
     {
-      "avg_volume": 4799353,
+      "avg_volume": 4806670,
       "currency": "USD",
       "day_pct": -2.09,
-      "dollar_volume": 843552942,
+      "dollar_volume": 844917902,
       "month_base": 170.86,
       "month_pct": 9.18,
       "name": "Datadog, Inc.",
@@ -2404,10 +2404,10 @@
       "week_pct": 12.54
     },
     {
-      "avg_volume": 36588505,
+      "avg_volume": 36628055,
       "currency": "USD",
       "day_pct": -4.47,
-      "dollar_volume": 25625894590,
+      "dollar_volume": 25654650277,
       "month_base": 690.46,
       "month_pct": 5.3,
       "name": "Micron Technology, Inc.",
@@ -2416,10 +2416,10 @@
       "week_pct": 12.39
     },
     {
-      "avg_volume": 4779318,
+      "avg_volume": 4783045,
       "currency": "USD",
       "day_pct": -5.68,
-      "dollar_volume": 2669478527,
+      "dollar_volume": 2671632075,
       "month_base": 550.74,
       "month_pct": 4.93,
       "name": "Lumentum Holdings Inc.",
@@ -2428,10 +2428,10 @@
       "week_pct": 12.29
     },
     {
-      "avg_volume": 8664659,
+      "avg_volume": 8708485,
       "currency": "USD",
       "day_pct": -2.54,
-      "dollar_volume": 1610081250,
+      "dollar_volume": 1618673259,
       "month_base": 182.13,
       "month_pct": 7.64,
       "name": "Arista Networks, Inc.",
@@ -2440,10 +2440,10 @@
       "week_pct": 12.2
     },
     {
-      "avg_volume": 10403731,
+      "avg_volume": 10407415,
       "currency": "USD",
       "day_pct": -5.59,
-      "dollar_volume": 3396720296,
+      "dollar_volume": 3398028831,
       "month_base": 328.4,
       "month_pct": 8.15,
       "name": "Dell Technologies Inc.",
@@ -2452,10 +2452,10 @@
       "week_pct": 12.06
     },
     {
-      "avg_volume": 6589880,
+      "avg_volume": 6590915,
       "currency": "USD",
       "day_pct": 0.77,
-      "dollar_volume": 208164881,
+      "dollar_volume": 208199922,
       "month_base": 32.16,
       "month_pct": 5.22,
       "name": "Celsius Holdings, Inc.",
@@ -2464,10 +2464,10 @@
       "week_pct": 12.02
     },
     {
-      "avg_volume": 1455834,
+      "avg_volume": 1456305,
       "currency": "USD",
       "day_pct": 2.97,
-      "dollar_volume": 419623139,
+      "dollar_volume": 419770273,
       "month_base": 289.83,
       "month_pct": 7.68,
       "name": "Targa Resources, Inc.",
@@ -2478,10 +2478,10 @@
   ],
   "week_losers": [
     {
-      "avg_volume": 28681965,
+      "avg_volume": 28772605,
       "currency": "USD",
       "day_pct": -9.24,
-      "dollar_volume": 2469471760,
+      "dollar_volume": 2475308998,
       "month_base": 79.55,
       "month_pct": -19.04,
       "name": "Strategy Inc",
@@ -2490,10 +2490,10 @@
       "week_pct": -21.1
     },
     {
-      "avg_volume": 55365131,
+      "avg_volume": 55381530,
       "currency": "USD",
       "day_pct": -4.0,
-      "dollar_volume": 153415333,
+      "dollar_volume": 153454692,
       "month_base": 2.89,
       "month_pct": -16.96,
       "name": "NIO Inc.",
@@ -2502,10 +2502,10 @@
       "week_pct": -15.79
     },
     {
-      "avg_volume": 4545904,
+      "avg_volume": 4546940,
       "currency": "USD",
       "day_pct": 1.37,
-      "dollar_volume": 360593865,
+      "dollar_volume": 360668989,
       "month_base": 82.51,
       "month_pct": -12.11,
       "name": "DexCom, Inc.",
@@ -2514,10 +2514,10 @@
       "week_pct": -14.83
     },
     {
-      "avg_volume": 9655906,
+      "avg_volume": 9676690,
       "currency": "USD",
       "day_pct": -6.22,
-      "dollar_volume": 1069932308,
+      "dollar_volume": 1071830334,
       "month_base": 103.91,
       "month_pct": -12.12,
       "name": "Coinbase Global, Inc.",
@@ -2526,10 +2526,10 @@
       "week_pct": -14.69
     },
     {
-      "avg_volume": 11213474,
+      "avg_volume": 11216030,
       "currency": "USD",
       "day_pct": 2.2,
-      "dollar_volume": 349104497,
+      "dollar_volume": 349177041,
       "month_base": 31.95,
       "month_pct": -11.17,
       "name": "Copart, Inc.",
@@ -2538,10 +2538,10 @@
       "week_pct": -14.52
     },
     {
-      "avg_volume": 7168684,
+      "avg_volume": 7168805,
       "currency": "USD",
       "day_pct": -2.05,
-      "dollar_volume": 429443086,
+      "dollar_volume": 429449646,
       "month_base": 58.59,
       "month_pct": -7.82,
       "name": "Fiserv, Inc.",
@@ -2550,10 +2550,10 @@
       "week_pct": -12.16
     },
     {
-      "avg_volume": 6355089,
+      "avg_volume": 6357475,
       "currency": "USD",
       "day_pct": 2.16,
-      "dollar_volume": 247261262,
+      "dollar_volume": 247348018,
       "month_base": 38.77,
       "month_pct": -6.22,
       "name": "Las Vegas Sands Corp.",
@@ -2562,10 +2562,10 @@
       "week_pct": -11.64
     },
     {
-      "avg_volume": 6392268,
+      "avg_volume": 6411215,
       "currency": "USD",
       "day_pct": 4.05,
-      "dollar_volume": 139754707,
+      "dollar_volume": 140139327,
       "month_base": 22.27,
       "month_pct": -8.85,
       "name": "Hormel Foods Corporation",
@@ -2574,10 +2574,10 @@
       "week_pct": -10.65
     },
     {
-      "avg_volume": 13340108,
+      "avg_volume": 13342740,
       "currency": "USD",
       "day_pct": -4.18,
-      "dollar_volume": 2230524236,
+      "dollar_volume": 2230950525,
       "month_base": 170.73,
       "month_pct": -5.13,
       "name": "QUALCOMM Incorporated",
@@ -2586,10 +2586,10 @@
       "week_pct": -9.65
     },
     {
-      "avg_volume": 40319484,
+      "avg_volume": 40345285,
       "currency": "USD",
       "day_pct": -12.8,
-      "dollar_volume": 253183146,
+      "dollar_volume": 253322320,
       "month_base": 5.77,
       "month_pct": -12.05,
       "name": "MARA Holdings, Inc.",
@@ -2598,10 +2598,10 @@
       "week_pct": -9.21
     },
     {
-      "avg_volume": 1518306,
+      "avg_volume": 1518305,
       "currency": "USD",
       "day_pct": 0.19,
-      "dollar_volume": 337540841,
+      "dollar_volume": 337540725,
       "month_base": 206.69,
       "month_pct": -6.47,
       "name": "Williams-Sonoma, Inc.",
@@ -2610,10 +2610,10 @@
       "week_pct": -9.18
     },
     {
-      "avg_volume": 8788601,
+      "avg_volume": 8792380,
       "currency": "USD",
       "day_pct": -1.45,
-      "dollar_volume": 1714369630,
+      "dollar_volume": 1715050746,
       "month_base": 193.56,
       "month_pct": -6.89,
       "name": "Salesforce, Inc.",
@@ -2622,10 +2622,10 @@
       "week_pct": -9.07
     },
     {
-      "avg_volume": 16417427,
+      "avg_volume": 16466260,
       "currency": "USD",
       "day_pct": -3.75,
-      "dollar_volume": 1529309356,
+      "dollar_volume": 1533433753,
       "month_base": 90.68,
       "month_pct": -6.86,
       "name": "ServiceNow, Inc.",
@@ -2634,10 +2634,10 @@
       "week_pct": -8.99
     },
     {
-      "avg_volume": 30243166,
+      "avg_volume": 30278955,
       "currency": "USD",
       "day_pct": -9.44,
-      "dollar_volume": 3386195643,
+      "dollar_volume": 3389685796,
       "month_base": 110.44,
       "month_pct": -11.7,
       "name": "Oracle Corporation",
@@ -2646,10 +2646,10 @@
       "week_pct": -8.97
     },
     {
-      "avg_volume": 27422579,
+      "avg_volume": 27438715,
       "currency": "USD",
       "day_pct": -3.66,
-      "dollar_volume": 13712209271,
+      "dollar_volume": 13719470493,
       "month_base": 487.2,
       "month_pct": -7.64,
       "name": "Microsoft Corporation",
@@ -2658,10 +2658,10 @@
       "week_pct": -8.69
     },
     {
-      "avg_volume": 2139843,
+      "avg_volume": 2139885,
       "currency": "USD",
       "day_pct": 0.64,
-      "dollar_volume": 90200175,
+      "dollar_volume": 90201833,
       "month_base": 43.08,
       "month_pct": -8.03,
       "name": "Alexandria Real Estate Equities",
@@ -2670,10 +2670,10 @@
       "week_pct": -8.65
     },
     {
-      "avg_volume": 2654850,
+      "avg_volume": 2655550,
       "currency": "USD",
       "day_pct": -0.86,
-      "dollar_volume": 585612521,
+      "dollar_volume": 585755939,
       "month_base": 216.51,
       "month_pct": -5.3,
       "name": "Ross Stores, Inc.",
@@ -2682,10 +2682,10 @@
       "week_pct": -8.55
     },
     {
-      "avg_volume": 554195,
+      "avg_volume": 554220,
       "currency": "USD",
       "day_pct": -1.47,
-      "dollar_volume": 387814448,
+      "dollar_volume": 387830948,
       "month_base": 707.19,
       "month_pct": -7.6,
       "name": "Fair Isaac Corporation",
@@ -2694,10 +2694,10 @@
       "week_pct": -7.78
     },
     {
-      "avg_volume": 380487603,
+      "avg_volume": 381135885,
       "currency": "USD",
       "day_pct": -7.81,
-      "dollar_volume": 59744891759,
+      "dollar_volume": 59834879824,
       "month_base": 152.55,
       "month_pct": -9.01,
       "name": "NVIDIA Corporation",
@@ -2706,10 +2706,10 @@
       "week_pct": -7.76
     },
     {
-      "avg_volume": 620664,
+      "avg_volume": 622945,
       "currency": "USD",
       "day_pct": 1.34,
-      "dollar_volume": 115724746,
+      "dollar_volume": 116130931,
       "month_base": 186.48,
       "month_pct": -4.52,
       "name": "Universal Health Services, Inc.",
