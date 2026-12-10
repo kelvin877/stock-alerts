@@ -7,9 +7,9 @@
       "exchange": "NasdaqGS",
       "name": "Apple Inc.",
       "prev_close": 354.05,
-      "price": 350.79,
+      "price": 348.07,
       "regular": 352.27,
-      "time": 1796853007
+      "time": 1796896674
     },
     "AMD": {
       "currency": "USD",
@@ -18,9 +18,9 @@
       "exchange": "NasdaqGS",
       "name": "Advanced Micro Devices, Inc.",
       "prev_close": 418.96,
-      "price": 436.07,
+      "price": 426.52,
       "regular": 437.85,
-      "time": 1796853008
+      "time": 1796896507
     },
     "AMZN": {
       "currency": "USD",
@@ -29,9 +29,9 @@
       "exchange": "NasdaqGS",
       "name": "Amazon.com, Inc.",
       "prev_close": 259.43,
-      "price": 257.2,
+      "price": 254.06,
       "regular": 257.55,
-      "time": 1796853002
+      "time": 1796896759
     },
     "APLD": {
       "currency": "USD",
@@ -40,9 +40,9 @@
       "exchange": "NasdaqGS",
       "name": "Applied Digital Corporation",
       "prev_close": 12.92,
-      "price": 13.25,
+      "price": 12.67,
       "regular": 13.05,
-      "time": 1796852993
+      "time": 1796895060
     },
     "AVGO": {
       "currency": "USD",
@@ -51,9 +51,9 @@
       "exchange": "NasdaqGS",
       "name": "Broadcom Inc.",
       "prev_close": 312.04,
-      "price": 318.75,
+      "price": 320.0,
       "regular": 316.37,
-      "time": 1796853007
+      "time": 1796896797
     },
     "AXTI": {
       "currency": "USD",
@@ -62,9 +62,9 @@
       "exchange": "NasdaqGS",
       "name": "AXT Inc",
       "prev_close": 33.36,
-      "price": 35.5,
+      "price": 33.9,
       "regular": 34.62,
-      "time": 1796852993
+      "time": 1796896773
     },
     "BE": {
       "currency": "USD",
@@ -73,9 +73,9 @@
       "exchange": "NYSE",
       "name": "Bloom Energy Corporation",
       "prev_close": 188.74,
-      "price": 195.04,
+      "price": 190.6,
       "regular": 193.59,
-      "time": 1796853005
+      "time": 1796896768
     },
     "BRK-B": {
       "currency": "USD",
@@ -84,9 +84,9 @@
       "exchange": "NYSE",
       "name": "Berkshire Hathaway Inc. New",
       "prev_close": 577.37,
-      "price": 570.6,
+      "price": 571.68,
       "regular": 571.49,
-      "time": 1796852488
+      "time": 1796895713
     },
     "CLSK": {
       "currency": "USD",
@@ -95,9 +95,9 @@
       "exchange": "NasdaqCM",
       "name": "CleanSpark, Inc.",
       "prev_close": 4.725,
-      "price": 5.35,
+      "price": 5.11,
       "regular": 5.33,
-      "time": 1796852999
+      "time": 1796893680
     },
     "COST": {
       "currency": "USD",
@@ -106,9 +106,9 @@
       "exchange": "NasdaqGS",
       "name": "Costco Wholesale Corporation",
       "prev_close": 1085.86,
-      "price": 1082.91,
+      "price": 1081.25,
       "regular": 1081.25,
-      "time": 1796852681
+      "time": 1796850001
     },
     "CRDO": {
       "currency": "USD",
@@ -117,9 +117,9 @@
       "exchange": "NasdaqGS",
       "name": "Credo Technology Group Holding ",
       "prev_close": 90.85,
-      "price": 95.5,
+      "price": 92.81,
       "regular": 94.24,
-      "time": 1796852990
+      "time": 1796896518
     },
     "CRWD": {
       "currency": "USD",
@@ -128,9 +128,9 @@
       "exchange": "NasdaqGS",
       "name": "CrowdStrike Holdings, Inc.",
       "prev_close": 257.23,
-      "price": 249.2093,
+      "price": 243.01,
       "regular": 246.37,
-      "time": 1796852898
+      "time": 1796895126
     },
     "CRWV": {
       "currency": "USD",
@@ -139,9 +139,9 @@
       "exchange": "NasdaqGS",
       "name": "CoreWeave, Inc.",
       "prev_close": 44.87,
-      "price": 47.35,
+      "price": 45.3205,
       "regular": 46.94,
-      "time": 1796853008
+      "time": 1796896810
     },
     "GEV": {
       "currency": "USD",
@@ -150,9 +150,9 @@
       "exchange": "NYSE",
       "name": "GE Vernova Inc.",
       "prev_close": 739.55,
-      "price": 743.4,
+      "price": 741.49,
       "regular": 741.49,
-      "time": 1796852929
+      "time": 1796850002
     },
     "GOOG": {
       "currency": "USD",
@@ -161,9 +161,9 @@
       "exchange": "NasdaqGS",
       "name": "Alphabet Inc.",
       "prev_close": 280.06,
-      "price": 279.6868,
+      "price": 276.3503,
       "regular": 278.59,
-      "time": 1796852944
+      "time": 1796896679
     },
     "HIVE.TO": {
       "currency": "CAD",
@@ -183,9 +183,9 @@
       "exchange": "NYSE",
       "name": "International Business Machines",
       "prev_close": 286.19,
-      "price": 282.0001,
+      "price": 280.84,
       "regular": 283.59,
-      "time": 1796852751
+      "time": 1796895404
     },
     "INTC": {
       "currency": "USD",
@@ -194,9 +194,9 @@
       "exchange": "NasdaqGS",
       "name": "Intel Corporation",
       "prev_close": 55.35,
-      "price": 57.3935,
+      "price": 55.72,
       "regular": 57.55,
-      "time": 1796853003
+      "time": 1796896761
     },
     "IREN": {
       "currency": "USD",
@@ -205,9 +205,9 @@
       "exchange": "NasdaqGS",
       "name": "IREN LIMITED",
       "prev_close": 13.35,
-      "price": 14.44,
+      "price": 13.8469,
       "regular": 14.29,
-      "time": 1796853009
+      "time": 1796896698
     },
     "JNJ": {
       "currency": "USD",
@@ -216,9 +216,9 @@
       "exchange": "NYSE",
       "name": "Johnson & Johnson",
       "prev_close": 267.84,
-      "price": 266.0,
+      "price": 266.5,
       "regular": 266.58,
-      "time": 1796852323
+      "time": 1796894760
     },
     "JPM": {
       "currency": "USD",
@@ -227,9 +227,9 @@
       "exchange": "NYSE",
       "name": "JP Morgan Chase & Co.",
       "prev_close": 311.53,
-      "price": 311.95,
+      "price": 311.7853,
       "regular": 312.69,
-      "time": 1796852614
+      "time": 1796895416
     },
     "META": {
       "currency": "USD",
@@ -238,9 +238,9 @@
       "exchange": "NasdaqGS",
       "name": "Meta Platforms, Inc.",
       "prev_close": 660.62,
-      "price": 651.0,
+      "price": 646.0,
       "regular": 651.17,
-      "time": 1796852997
+      "time": 1796896420
     },
     "MRNA": {
       "currency": "USD",
@@ -249,9 +249,9 @@
       "exchange": "NasdaqGS",
       "name": "Moderna, Inc.",
       "prev_close": 256.68,
-      "price": 251.4938,
+      "price": 245.5,
       "regular": 250.36,
-      "time": 1796852965
+      "time": 1796896470
     },
     "MSFT": {
       "currency": "USD",
@@ -260,9 +260,9 @@
       "exchange": "NasdaqGS",
       "name": "Microsoft Corporation",
       "prev_close": 476.88,
-      "price": 457.39,
+      "price": 453.5803,
       "regular": 457.89,
-      "time": 1796852997
+      "time": 1796896470
     },
     "MU": {
       "currency": "USD",
@@ -270,10 +270,10 @@
       "day_low": 664.01,
       "exchange": "NasdaqGS",
       "name": "Micron Technology, Inc.",
-      "prev_close": 665.0546,
-      "price": 738.76,
+      "prev_close": 665.055,
+      "price": 717.72,
       "regular": 739.08,
-      "time": 1796853011
+      "time": 1796896800
     },
     "NBIS": {
       "currency": "USD",
@@ -282,9 +282,9 @@
       "exchange": "NasdaqGS",
       "name": "Nebius Group N.V.",
       "prev_close": 92.535,
-      "price": 100.82,
+      "price": 97.22,
       "regular": 100.11,
-      "time": 1796853004
+      "time": 1796896700
     },
     "NOW": {
       "currency": "USD",
@@ -293,9 +293,9 @@
       "exchange": "NYSE",
       "name": "ServiceNow, Inc.",
       "prev_close": 86.17,
-      "price": 84.95,
+      "price": 83.45,
       "regular": 83.98,
-      "time": 1796852952
+      "time": 1796896419
     },
     "NVDA": {
       "currency": "USD",
@@ -304,9 +304,9 @@
       "exchange": "NasdaqGS",
       "name": "NVIDIA Corporation",
       "prev_close": 129.86,
-      "price": 134.68,
+      "price": 132.75,
       "regular": 132.82,
-      "time": 1796853012
+      "time": 1796896781
     },
     "NVTS": {
       "currency": "USD",
@@ -315,9 +315,9 @@
       "exchange": "NasdaqGM",
       "name": "Navitas Semiconductor Corporati",
       "prev_close": 7.09,
-      "price": 7.36,
+      "price": 7.14,
       "regular": 7.33,
-      "time": 1796852977
+      "time": 1796896707
     },
     "O": {
       "currency": "USD",
@@ -326,9 +326,9 @@
       "exchange": "NYSE",
       "name": "Realty Income Corporation",
       "prev_close": 59.26,
-      "price": 59.3705,
+      "price": 59.27,
       "regular": 59.3,
-      "time": 1796852984
+      "time": 1796893618
     },
     "ORCL": {
       "currency": "USD",
@@ -337,9 +337,9 @@
       "exchange": "NYSE",
       "name": "Oracle Corporation",
       "prev_close": 97.18,
-      "price": 99.8173,
+      "price": 98.2203,
       "regular": 99.35,
-      "time": 1796852987
+      "time": 1796896769
     },
     "PLTR": {
       "currency": "USD",
@@ -348,9 +348,9 @@
       "exchange": "NasdaqGS",
       "name": "Palantir Technologies Inc.",
       "prev_close": 184.42,
-      "price": 188.8601,
+      "price": 184.86,
       "regular": 188.41,
-      "time": 1796852900
+      "time": 1796896517
     },
     "RIOT": {
       "currency": "USD",
@@ -359,9 +359,9 @@
       "exchange": "NasdaqCM",
       "name": "Riot Platforms, Inc.",
       "prev_close": 17.15,
-      "price": 18.76,
+      "price": 18.88,
       "regular": 18.88,
-      "time": 1796852997
+      "time": 1796850000
     },
     "SNOW": {
       "currency": "USD",
@@ -370,9 +370,9 @@
       "exchange": "NYSE",
       "name": "Snowflake Inc.",
       "prev_close": 298.28,
-      "price": 292.72,
+      "price": 287.48,
       "regular": 292.24,
-      "time": 1796852970
+      "time": 1796893920
     },
     "SOFI": {
       "currency": "USD",
@@ -381,9 +381,9 @@
       "exchange": "NasdaqGS",
       "name": "SoFi Technologies, Inc.",
       "prev_close": 13.08,
-      "price": 13.38,
+      "price": 13.16,
       "regular": 13.33,
-      "time": 1796853009
+      "time": 1796896741
     },
     "SPCX": {
       "currency": "USD",
@@ -392,9 +392,9 @@
       "exchange": "NasdaqGS",
       "name": "Space Exploration Technologies ",
       "prev_close": 135.125,
-      "price": 138.3,
+      "price": 138.52,
       "regular": 137.98,
-      "time": 1796853001
+      "time": 1796896799
     },
     "TSLA": {
       "currency": "USD",
@@ -403,9 +403,9 @@
       "exchange": "NasdaqGS",
       "name": "Tesla, Inc.",
       "prev_close": 364.7,
-      "price": 351.0,
+      "price": 350.5,
       "regular": 349.02,
-      "time": 1796853008
+      "time": 1796896733
     },
     "TSM": {
       "currency": "USD",
@@ -414,9 +414,9 @@
       "exchange": "NYSE",
       "name": "Taiwan Semiconductor Manufactur",
       "prev_close": 337.64,
-      "price": 341.5,
+      "price": 336.05,
       "regular": 341.43,
-      "time": 1796853007
+      "time": 1796896586
     },
     "V": {
       "currency": "USD",
@@ -425,9 +425,9 @@
       "exchange": "NYSE",
       "name": "Visa Inc.",
       "prev_close": 437.47,
-      "price": 439.64,
+      "price": 437.8,
       "regular": 439.72,
-      "time": 1796852079
+      "time": 1796894323
     },
     "VRT": {
       "currency": "USD",
@@ -436,10 +436,10 @@
       "exchange": "NYSE",
       "name": "Vertiv Holdings, LLC",
       "prev_close": 178.85,
-      "price": 184.0001,
+      "price": 182.45,
       "regular": 185.03,
-      "time": 1796853012
+      "time": 1796896593
     }
   },
-  "updated": "2026-12-09T21:50:14+00:00"
+  "updated": "2026-12-10T10:00:16+00:00"
 }
