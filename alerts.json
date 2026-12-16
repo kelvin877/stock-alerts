@@ -377,6 +377,14 @@
       "price": 110,
       "note": "",
       "created_at": "2026-12-16T20:01:28.620Z"
+    },
+    {
+      "id": "mxqk3mwwirte20",
+      "symbol": "GOOG",
+      "condition": "below",
+      "price": 255,
+      "note": "",
+      "created_at": "2026-12-16T20:01:49.760Z"
     }
   ]
 }
