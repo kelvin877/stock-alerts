@@ -385,6 +385,14 @@
       "price": 750,
       "note": "",
       "created_at": "2026-12-16T20:02:07.388Z"
+    },
+    {
+      "id": "mxqk4gdi5kn6zz",
+      "symbol": "ORCL",
+      "condition": "below",
+      "price": 100,
+      "note": "",
+      "created_at": "2026-12-16T20:02:27.942Z"
     }
   ]
 }
