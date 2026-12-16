@@ -291,14 +291,6 @@
       "created_at": "2026-11-12T01:12:48.472Z"
     },
     {
-      "id": "mwcuub8s63gg5l",
-      "symbol": "TSM",
-      "condition": "below",
-      "price": 350,
-      "note": "",
-      "created_at": "2026-11-12T01:14:01.708Z"
-    },
-    {
       "id": "mwcuw1c0atg0bq",
       "symbol": "META",
       "condition": "below",
