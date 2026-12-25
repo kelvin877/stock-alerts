@@ -73,7 +73,7 @@
       "exchange": "NYSE",
       "name": "Bloom Energy Corporation",
       "prev_close": 217.51,
-      "price": 212.0,
+      "price": 211.9,
       "regular": 212.42,
       "time": 1798149598
     },
@@ -255,7 +255,7 @@
     },
     "MSFT": {
       "currency": "USD",
-      "day_high": 466.79,
+      "day_high": 466.84,
       "day_low": 462.58,
       "exchange": "NasdaqGS",
       "name": "Microsoft Corporation",
@@ -267,7 +267,7 @@
     "MU": {
       "currency": "USD",
       "day_high": 783.124,
-      "day_low": 755.28,
+      "day_low": 755.34,
       "exchange": "NasdaqGS",
       "name": "Micron Technology, Inc.",
       "prev_close": 771.03,
@@ -399,7 +399,7 @@
     "TSLA": {
       "currency": "USD",
       "day_high": 399.41,
-      "day_low": 393.0,
+      "day_low": 393.03,
       "exchange": "NasdaqGS",
       "name": "Tesla, Inc.",
       "prev_close": 394.02,
@@ -441,5 +441,5 @@
       "time": 1798149557
     }
   },
-  "updated": "2026-12-25T10:56:04+00:00"
+  "updated": "2026-12-25T17:26:41+00:00"
 }
